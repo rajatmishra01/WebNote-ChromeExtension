@@ -1,0 +1,90 @@
+body{
+    margin: 0;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+
+#input-el{
+    border: 1px solid ;
+    border-color: #5f9341;
+    /* width: 99%; */
+    height: 40px;
+    margin: 5px;
+    padding: 0px;
+    box-sizing: border-box;   
+    
+    /*for making the input element fixed evenly and let it not be moved in the right corner we can use  this button if we dont use  this you will notice that the input box right border gets sacrificed due to this you can use the full width else we were using 99% of the width*/
+    
+    width: 100%;
+
+    
+    /* align-items: center;
+    display: flex;
+    justify-content: center;
+    text-align: center; */
+}
+
+#input-btn{
+    background-color: #5f9341;
+    font-weight: 600;
+    color: white;
+    padding: 0px;
+    font-size: 20px;
+    width: 100px;
+    margin: 5px;
+    padding-top:5px;
+    padding-bottom: 5px;
+    border: 1px solid #5f9341
+
+    
+    
+}
+
+ul {
+    list-style-type: none;
+    margin: 5px;
+    padding: 0px;
+}
+
+li {
+    font-weight: 600;
+    margin-top: 5px;
+
+}
+
+li a {
+    color: #5f9341;
+   
+}
+
+#delete-btn{
+    color: #5f9341;
+    border: 1px solid #5f9341;
+    padding: 0px;
+    font-size: 20px;
+    width: 100px;
+    margin: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-weight: 600;
+    
+
+}
+
+/* #tab-btn{
+    background-color: #5f9341;
+    font-weight: 600;
+    color: white;
+    padding: 0px;
+    font-size: 20px;
+    width: 100px;
+    margin: 5px;
+    padding-top:5px;
+    padding-bottom: 5px;
+    border: 1px solid #5f9341
+
+
+} */
+
